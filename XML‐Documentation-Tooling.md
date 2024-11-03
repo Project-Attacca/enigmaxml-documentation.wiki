@@ -1,0 +1,1 @@
+This wiki page is so we can brainstorm how to document the enigmaxml file in a good way.
