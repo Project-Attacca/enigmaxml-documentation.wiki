@@ -28,9 +28,9 @@ In early stages of planning, the data options need to be explored to find the be
 Probably the hardest part of this task is deciding on a tooling to automation the generation of documentation from a single model.  The tooling options are heavily dependent on the Data Option chosen, and vice versa.  It is also worth considering the longevity of dependencies when planning the tooling.
 
 ## Tooling options:
+- Doxygen: https://doxygen.nl/ - Doxygen is great at generating an html site from c/c++ source code. There are also extensions for python and other languages. It may be that one could devise comments in an xsd to generate an html site from that.
 - JSDoc: https://jsdoc.app/ - JSDoc uses a standard doxygen comment format to allow for creation of documentation pages for a node project.  It does require a good number of dependencies, and requires the source to be written in javascript however.
 - Webpack: https://webpack.js.org/ - Webpack is a flexible and well known transpiler for javascript.  Still unsure on the ability of webpack to create XSD or DTD files.
-- Doxygen: https://doxygen.nl/ - Doxygen is great at generating an html site from c/c++ source code. There are also extensions for python and other languages. It may be that one could devise comments in an xsd to generate an html site from that.
 
 ## Tooling Discussion
 CPR: I can guess immediately that we are going to have to decide on the data format first before even considering a tooling option.  I know I am a big fan of dynamic includes, so for example, we could enumerate over all the various types of entries, and create a meaningful collection of objects that makes sense in a music format, so the model is more readable.
